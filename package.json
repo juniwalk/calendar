@@ -1,0 +1,25 @@
+{
+	"name": "@juniwalk/calendar",
+	"private": true,
+
+	"engines": {
+		"node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+	},
+
+	"files": [
+		"assets/"
+	],
+
+	"dependencies": {
+		"fullcalendar": "^6.1.22",
+		"naja": "^3.3.3"
+	},
+
+	"devDependencies": {
+		"jsdom": "^31.0.1"
+	},
+
+	"scripts": {
+		"test": "node --test tests/Assets/*.test.js"
+	}
+}
